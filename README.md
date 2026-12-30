@@ -1,6 +1,6 @@
 <!-- ANIMATED BANNER --> 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0000,100:000000&height=220&section=header&text=SAHIL%20DEV%20KAMBLI&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=Computer%20Engineering%20Student%20%7C%20FUll+STACK%20Developer&descAlignY=60&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0000,100:000000&height=220&section=header&text=SAHIL%20DEV%20KAMBLI&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=Computer%20Engineering%20Student%20%7C%20FUll+STACK%20DEVELOPER&descAlignY=60&animation=fadeIn" />
 </p>
 
 
@@ -10,7 +10,7 @@
 
 <!-- Typing Intro -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1200&center=true&vCenter=true&width=950&color=FF0000&lines=FULL+STACK+DEVELOPER;HTML%2C+CSS%2C+JavaScript+%7C+FULL+stack+DEVELOPER+%7C+Open+Source;Always+Learning+%7C+Building+Innovative+Projects" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1200&center=true&vCenter=true&width=950&color=FF0000&lines=FULL+STACK+DEVELOPER;HTML%2C+CSS%2C+JavaScript+%7C+FULL+STACK+DEVELOPER+%7C+Open+Source;Always+Learning+%7C+Building+Innovative+Projects" />
 </p>
 
 ---
@@ -19,7 +19,7 @@
 <tr>
 <td valign="top" width="100%">
 
-<b>💻 Full Stack Java Web Developer</b><br>
+<b>💻 Full Stack Java Developer</b><br>
 ⚡ Building scalable web applications with React & FastAPI<br>
 🚀 Passionate about AI and clean UI<br>
 🤝 Open to internships
@@ -68,11 +68,11 @@
 
  **📌Featured Projects**
 
-<h3>• AI Life Logging Platform </h3>  
-<h3>• TO-DO LIST APP </h3>
-<h3>• Calculator</h3>
-<h3>• Clash Of Clans information website</h3> 
-<h3>• Full Stack Web Apps </h3> 
+<h3>• HOSPITAL PATIENT TRACKING AND INVENTORY MANAGEMENT SYSTEM</h3>  
+<h3>• AUTOCARE </h3>
+<h3>• STUDENT MANAGEMENT SYSTEM USING HYBERNET</h3>
+<h3>• 3D CAR SHOWROOM</h3> 
+<h3>• TRAVELLIA </h3> 
 
 
 ---
