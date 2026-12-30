@@ -22,7 +22,7 @@
 <b>💻 Full Stack Java Developer</b><br>
 ⚡ Building scalable web applications with React & FastAPI<br>
 🚀 Passionate about AI and clean UI<br>
-🤝 Open to internships
+🤝 AVAILABLE FOR JOBS
 
 </td>
 
