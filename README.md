@@ -10,7 +10,7 @@
 
 <!-- Typing Intro -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1200&center=true&vCenter=true&width=950&color=FF0000&lines=FULL+STACK+DEVELOPER;SPRING%2C+HYBERNET%2C+JAVA+%7C+FULL+STACK+DEVELOPER+%7C+Open+Source;Always+Learning+%7C+Building+Innovative+Projects" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1200&center=true&vCenter=true&width=950&color=FF0000&lines=FULL+STACK+DEVELOPER;SPRING%2C+HYBERNET%2C+JAVA+%7C+FULL+STACK+DEVELOPER+%7C+OPEN+SOURCE;Always+Learning+%7C+Building+Innovative+Projects" />
 </p>
 
 ---
